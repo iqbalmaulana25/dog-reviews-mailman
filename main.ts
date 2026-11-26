@@ -1,5 +1,6 @@
 // The Dog Reviews the Mailman
 // Writes one funny one-line dog review of the mailman to /output/entry.txt
+// Entry is 121 chars, inside the 200-char limit.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
